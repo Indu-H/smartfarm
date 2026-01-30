@@ -1,0 +1,118 @@
+{
+  "placeholderImages": [
+    {
+      "id": "userAvatar",
+      "description": "User avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1648218943004-5ec604ef627a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcm9maWxlJTIwcGVyc29ufGVufDB8fHx8MTc1ODcwNDgzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "profile person"
+    },
+    {
+      "id": "postImage1",
+      "description": "A vibrant field of sunflowers under a clear blue sky",
+      "imageUrl": "https://images.unsplash.com/photo-1536633125620-8a3245c11ffa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdW5mbG93ZXIlMjBmaWVsZHxlbnwwfHx8fDE3NTg3MDkxMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sunflower field"
+    },
+    {
+      "id": "postImage2",
+      "description": "Close-up of a tractor working in a dusty field at sunset",
+      "imageUrl": "https://images.unsplash.com/photo-1690493461842-ea407c84a22a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0cmFjdG9yJTIwc3Vuc2V0fGVufDB8fHx8MTc1ODcyNDUyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tractor sunset"
+    },
+    {
+      "id": "postImage3",
+      "description": "Rows of green corn stalks stretching into the distance",
+      "imageUrl": "https://images.unsplash.com/photo-1551810080-3eb3be72d3f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb3JuJTIwZmllbGR8ZW58MHx8fHwxNzU4NzE5NDU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corn field"
+    },
+    {
+      "id": "wheatSowing",
+      "description": "A tractor with a seed drill is sowing wheat seeds in a prepared field.",
+      "imageUrl": "https://images.unsplash.com/photo-1682008925512-0ff1db747854?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0cmFjdG9yJTIwc293aW5nfGVufDB8fHx8MTc2MjQyNTU4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tractor sowing"
+    },
+    {
+      "id": "wheatGermination",
+      "description": "Close-up of young green wheat shoots emerging from the soil.",
+      "imageUrl": "https://images.unsplash.com/photo-1716434993326-a3958bba6f36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3aGVhdCUyMHNlZWRsaW5nfGVufDB8fHx8MTc2MjQyNTU4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wheat seedling"
+    },
+    {
+      "id": "wheatTillering",
+      "description": "A healthy wheat plant with multiple tillers or stems.",
+      "imageUrl": "https://images.unsplash.com/photo-1658996685156-0fcf18f24063?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3aGVhdCUyMHBsYW50fGVufDB8fHx8MTc2MjQyNTU4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wheat plant"
+    },
+    {
+      "id": "wheatFlowering",
+      "description": "A close-up of a wheat head (spike) in the flowering stage.",
+      "imageUrl": "https://images.unsplash.com/photo-1675494853066-c21c083d6128?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3aGVhdCUyMGZsb3dlcnxlbnwwfHx8fDE3NjI0MjU1ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wheat flower"
+    },
+    {
+      "id": "wheatHarvest",
+      "description": "A combine harvester cutting and threshing a field of golden ripe wheat.",
+      "imageUrl": "https://images.unsplash.com/photo-1437252611977-07f74518abd7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3aGVhdCUyMGhhcnZlc3R8ZW58MHx8fHwxNzYyNDE2OTYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wheat harvest"
+    },
+    {
+      "id": "cornSowing",
+      "description": "A farmer planting corn kernels into the soil.",
+      "imageUrl": "https://images.unsplash.com/photo-1655048411815-a3cee7e8d4e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwbGFudGluZyUyMGNvcm58ZW58MHx8fHwxNzYyNDI1NTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "planting corn"
+    },
+    {
+      "id": "cornVE",
+      "description": "A single corn seedling emerging from the ground.",
+      "imageUrl": "https://images.unsplash.com/photo-1615485291262-eee9f6529056?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb3JuJTIwc3Byb3V0fGVufDB8fHx8MTc2MjQyNTU4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corn sprout"
+    },
+    {
+      "id": "cornV6",
+      "description": "A young corn plant at the V6 stage, about knee-high.",
+      "imageUrl": "https://images.unsplash.com/photo-1745962417529-44139fbf5c3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx5b3VuZyUyMGNvcm58ZW58MHx8fHwxNzYyNDI1NTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "young corn"
+    },
+    {
+      "id": "cornTasseling",
+      "description": "A corn stalk with a tassel at the top, shedding pollen.",
+      "imageUrl": "https://images.unsplash.com/photo-1758164280826-b7368e8109b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb3JuJTIwdGFzc2VsfGVufDB8fHx8MTc2MjQyNTU4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corn tassel"
+    },
+    {
+      "id": "cornHarvest",
+      "description": "A dry, mature corn stalk with a full ear ready for harvest.",
+      "imageUrl": "https://images.unsplash.com/photo-1649251273359-e62563d68c34?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb3JuJTIwZWFyfGVufDB8fHx8MTc2MjQyNTU4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corn ear"
+    },
+    {
+      "id": "tomatoSeeds",
+      "description": "Planting tiny tomato seeds in an indoor seed starting tray.",
+      "imageUrl": "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwbGFudGluZyUyMHNlZWRzfGVufDB8fHx8MTc2MjQyNTU4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "planting seeds"
+    },
+    {
+      "id": "tomatoSeedling",
+      "description": "A small tomato seedling with its first true leaves.",
+      "imageUrl": "https://images.unsplash.com/photo-1682879398540-1bd84d4ea779?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0b21hdG8lMjBzcHJvdXR8ZW58MHx8fHwxNzYyNDI1NTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tomato sprout"
+    },
+    {
+      "id": "tomatoFlowering",
+      "description": "A tomato plant with bright yellow star-shaped flowers.",
+      "imageUrl": "https://images.unsplash.com/photo-1647950730483-9f3c6de50d14?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0b21hdG8lMjBmbG93ZXJ8ZW58MHx8fHwxNzYyNDI1NTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tomato flower"
+    },
+    {
+      "id": "tomatoFruiting",
+      "description": "A cluster of small, green, unripe tomatoes forming on the vine.",
+      "imageUrl": "https://images.unsplash.com/photo-1630172822612-27d562f51f40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxncmVlbiUyMHRvbWF0b2VzfGVufDB8fHx8MTc2MjQyNTU4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green tomatoes"
+    },
+    {
+      "id": "tomatoHarvest",
+      "description": "A hand picking a ripe, red tomato from the vine.",
+      "imageUrl": "https://images.unsplash.com/photo-1663310549878-eef93874df6f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyaXBlJTIwdG9tYXRvfGVufDB8fHx8MTc2MjQyNTU5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ripe tomato"
+    }
+  ]
+}
